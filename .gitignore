@@ -1,0 +1,6 @@
+.venv/
+.venv-linux/
+.uv-cache/
+__pycache__/
+lake/
+spark-warehouse/

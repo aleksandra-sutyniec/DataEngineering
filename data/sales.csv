@@ -1,0 +1,10 @@
+sale_id,sale_date,category,quantity,unit_price
+S001,2026-01-10,Books,2,35.00
+S002,2026-01-10,Electronics,1,199.99
+S003,2026-01-10,books,1,50.00
+S004,2026-01-11,Books,3,20.00
+S005,2026-01-11,Electronics,2,89.50
+S006,2026-01-11,Electronics,1,41.25
+S002,2026-01-10,Electronics,1,199.99
+S007,2026-01-11,Books,-1,50.00
+S008,2026-02-30,Books,1,25.00
